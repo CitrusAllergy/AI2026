@@ -1,0 +1,23 @@
+﻿task,algorithm,order,depth,result,expanded,generated,visited,leaves,cutoffs,skipped_children,seconds
+q1,UCS,,,7,17,18,,,,,3.420000030018855e-05
+q1,A*,,,7,14,16,,,,,3.0300001526484266e-05
+q2,UCS,,,7,15,24,,,,,4.7399998948094435e-05
+q2,A*,,,7,11,19,,,,,3.3399999665562063e-05
+q1_open30,UCS,,,58,900,900,,,,,0.0033536999999341788
+q1_open30,A*,,,58,900,900,,,,,0.0022110999998403713
+q3,Minimax,natural,,5,,,15,8,0,0,1.1199999789823778e-05
+q3,Minimax,reverse,,5,,,15,8,0,0,1.5199999324977398e-05
+q3,Alpha-beta,natural,,5,,,14,7,1,1,8.099999831756577e-06
+q3,Alpha-beta,reverse,,5,,,14,7,1,1,8.600000001024455e-06
+q4,Minimax,natural,2,"{'best_target': 'T2', 'best_value': -1}",,,17,12,0,0,5.77000009798212e-05
+q4,Alpha-beta,natural,2,"{'best_target': 'T2', 'best_value': -1}",,,13,8,2,4,3.079999987676274e-05
+q4,Minimax,reverse,2,"{'best_target': 'T2', 'best_value': -1}",,,17,12,0,0,3.5600000046542846e-05
+q4,Alpha-beta,reverse,2,"{'best_target': 'T2', 'best_value': -1}",,,16,11,1,1,3.300000025774352e-05
+q4,Minimax,gain,2,"{'best_target': 'T2', 'best_value': -1}",,,17,12,0,0,3.990000004705507e-05
+q4,Alpha-beta,gain,2,"{'best_target': 'T2', 'best_value': -1}",,,11,6,3,6,2.680000034160912e-05
+q4,Minimax,natural,4,"{'best_target': 'T3', 'best_value': 3}",,,65,24,0,0,0.00013450000005832408
+q4,Alpha-beta,natural,4,"{'best_target': 'T3', 'best_value': 3}",,,47,16,5,6,9.950000094249845e-05
+q4,Minimax,reverse,4,"{'best_target': 'T3', 'best_value': 3}",,,65,24,0,0,0.0001342999985354254
+q4,Alpha-beta,reverse,4,"{'best_target': 'T3', 'best_value': 3}",,,46,16,4,5,9.710000085760839e-05
+q4,Minimax,gain,4,"{'best_target': 'T3', 'best_value': 3}",,,65,24,0,0,0.00015420000090671238
+q4,Alpha-beta,gain,4,"{'best_target': 'T3', 'best_value': 3}",,,37,12,6,8,9.110000064538326e-05
