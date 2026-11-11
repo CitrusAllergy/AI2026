@@ -1,4 +1,4 @@
-"""统一验证与对照实验：python run_experiments.py。只使用 Python 标准库。"""
+"""统一验证与对照实验：在 exp2 目录运行 python code/run_experiments.py。"""
 import csv
 import heapq
 import json
@@ -98,7 +98,7 @@ def main():
                 assert result == expected, (h,order,result)
                 rows.append(dict(task='q4',algorithm='Alpha-beta' if pruning else 'Minimax',
                                  order=order,depth=h,result=result,**stats))
-    out = Path(__file__).resolve().parent / 'results'
+    out = Path(__file__).resolve().parent.parent / 'results'
     out.mkdir(exist_ok=True)
     (out/'results.json').write_text(json.dumps(dict(validation=check,distance_matrix=d,
         paths=paths,experiments=rows),ensure_ascii=False,indent=2),encoding='utf-8')

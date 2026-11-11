@@ -8,24 +8,26 @@
 
 | 文件 | 内容 |
 | --- | --- |
-| `q1_maze.py` | 迷宫寻路，以及共用的 A* 搜索函数 |
-| `q2_terrain.py` | 加权地形的最小费用搜索 |
-| `q3_game_tree.py` | 给定博弈树的 Minimax 与 Alpha-beta |
-| `q4_treasure.py` | 距离矩阵、宝藏分配与不同深度下的决策 |
-| `run_experiments.py` | 正确性检查和对照实验 |
+| `code/q1_maze.py` | 迷宫寻路，以及共用的 A* 搜索函数 |
+| `code/q2_terrain.py` | 加权地形的最小费用搜索 |
+| `code/q3_game_tree.py` | 给定博弈树的 Minimax 与 Alpha-beta |
+| `code/q4_treasure.py` | 距离矩阵、宝藏分配与不同深度下的决策 |
+| `code/run_experiments.py` | 正确性检查和对照实验 |
+| `requirements.txt` | Python 版本说明；本实验只使用标准库 |
 | `results/` | 路径、距离矩阵和搜索统计 |
 
 ## 运行方式
 
-使用 Python 3.10 或以上版本，无须安装额外依赖。在本目录打开终端，运行：
+使用 Python 3.10 或以上版本，已在 Python 3.14.7 下验证。实验只使用标准库，`requirements.txt` 中没有需要额外安装的包。在本目录打开终端，运行：
 
 ```bash
-python run_experiments.py
+python -m pip install -r requirements.txt
+python code/run_experiments.py
 ```
 
 程序会检查样例、边界情况、100 张随机地图和 100 棵随机博弈树，并将对照结果保存到 `results/results.json` 和 `results/comparison.csv`，再次运行会更新这两个文件。
 
-各题也可以分别运行，例如 `python q1_maze.py`。脚本默认使用题目样例；第二、四题会导入第一题的搜索函数，因此这些文件需要保存在同一目录。
+各题也可以分别运行，例如 `python code/q1_maze.py`。脚本默认使用题目样例；第二、四题会导入第一题的搜索函数，因此五个脚本统一放在 `code/` 中。结果仍保存到本目录的 `results/`。
 
 ## 结果与观察
 
