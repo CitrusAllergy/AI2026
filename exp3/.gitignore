@@ -1,0 +1,10 @@
+/.venv/
+/data/raw/
+/data/cifar-10-batches-py/
+__pycache__/
+/results/smoke/
+/results/**/best.pt
+/results/**/features_*.pt
+/models/
+/runs/
+/report_work/preview/

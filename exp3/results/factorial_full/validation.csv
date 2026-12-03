@@ -1,0 +1,9 @@
+crop,flip,lr_schedule,run,best_epoch,best_val_accuracy,val_loss_at_best_epoch,epoch8_val_accuracy
+0,0,0,baseline_2threads,8,0.7624,0.7492034398555756,0.7624
+0,0,1,lr_schedule,7,0.7808,0.6427719964981079,0.7802
+0,1,0,flip_2threads,8,0.7802,0.6616633118391037,0.7802
+0,1,1,flip_lr_schedule_2threads,7,0.7958,0.6024254632472992,0.791
+1,0,0,crop_2threads,8,0.7728,0.6654735663414001,0.7728
+1,0,1,crop_lr_schedule_2threads,8,0.775,0.6564039585113526,0.775
+1,1,0,both_2threads,8,0.7696,0.6837151299476624,0.7696
+1,1,1,both_lr_schedule_2threads,7,0.7776,0.6567635598182678,0.7736
